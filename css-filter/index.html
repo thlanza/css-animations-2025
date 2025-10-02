@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .responsive {
+          width: 80%;
+          max-width: 900px;
+          height: auto;
+        }
+        img {
+          /* filter: blur(1px); */
+          /* filter: brightness(100%) */
+          /* filter: contrast(50%); */
+          /* filter: drop-shadow(18px -8px 1px red) */
+          /* filter: grayscale(50%) */
+          /* filter: hue-rotate(360deg) */
+          /* filter: invert(100%) */
+          /* filter: opacity(100%) */
+          /* filter: saturate(0%) */
+          /* filter: sepia(100%); */
+          filter: blur(2px) hue-rotate(100deg) saturate(200%)
+        }
+        </style>
+</head>
+<body>
+    <h2>CSS Filter</h2>
+
+<p>The filter property in CSS allows you to apply graphical effects such as blurring, color shifting, or brightness adjustments to elements. </p>
+
+<img src="image.jpg" alt="Nature" class="responsive" width="900" height="400">
+</body>
+</html>
